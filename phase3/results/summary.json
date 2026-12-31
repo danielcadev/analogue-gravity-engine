@@ -1,0 +1,250 @@
+{
+  "results": {
+    "C": {
+      "peak": 0.2123822206842041,
+      "w_peak": 0.699,
+      "peak_coarse": 0.21238146483952636,
+      "G070": 0.21238146483952636,
+      "G1": 8.004104046221983e-10,
+      "change": 0.0,
+      "threshold": 3.629334327071021e-06,
+      "resolved": false,
+      "uncertainty": 1.2097781090236737e-06,
+      "root": 1.0000000004768919,
+      "bracket": [
+        1.0,
+        1.00025
+      ],
+      "above_max": -0.00041959671792590747,
+      "n_above": 92,
+      "above_detected": [],
+      "rms": [
+        1.7320711627783952e-06,
+        4.31178399028178e-08
+      ],
+      "order": 5.328069490265545,
+      "energy": [
+        4.8418075193280264e-08,
+        5.593692934634704e-08
+      ],
+      "control_max": {
+        "mesh": 7.64973244749001e-08,
+        "radius": 4.737189729375757e-08,
+        "time": 5.7932810295646675e-06,
+        "truncation": 0.0,
+        "incoming": 1.0901915769089378e-30,
+        "current": 9.938111686369488e-08
+      },
+      "control_at_peak": {
+        "mesh": 1.8265480239421095e-09,
+        "radius": 1.1492521823086577e-08,
+        "time": 1.2097781090236737e-06,
+        "truncation": 0.0,
+        "incoming": 3.0227029152682266e-31,
+        "current": 4.479596860118562e-08
+      },
+      "main_1": 1.2123814648395264,
+      "converted": 2.7552338285481555e-31
+    },
+    "Q5": {
+      "peak": 0.2123738146729035,
+      "w_peak": 0.699,
+      "peak_coarse": 0.21237316433777265,
+      "G070": 0.21237316433777265,
+      "G1": -6.03314276741429e-05,
+      "change": -8.406011300587934e-06,
+      "threshold": 7.25640716114917e-06,
+      "resolved": true,
+      "uncertainty": 1.2090242780260496e-06,
+      "root": 0.9999640317181617,
+      "bracket": [
+        0.99975,
+        1.0
+      ],
+      "above_max": -0.00048011482633125713,
+      "n_above": 92,
+      "above_detected": [],
+      "rms": [
+        2.2833981559223132e-06,
+        5.2156872426237e-08
+      ],
+      "order": 5.452181272554652,
+      "energy": [
+        1.1074994617416814e-06,
+        2.223747805831062e-07
+      ],
+      "control_max": {
+        "mesh": 8.909434789927673e-08,
+        "radius": 3.0481226853673604e-07,
+        "time": 5.792543203098077e-06,
+        "truncation": 6.675437980163679e-12,
+        "incoming": 3.1102196782445106e-19,
+        "current": 1.0405188688444866e-07
+      },
+      "control_at_peak": {
+        "mesh": 4.858829782961038e-09,
+        "radius": 2.744618747829719e-07,
+        "time": 1.2090242780260496e-06,
+        "truncation": 1.9984014443252818e-14,
+        "incoming": 5.769323296066848e-25,
+        "current": 5.4199781107655554e-08
+      },
+      "main_1": 1.2123602712553063,
+      "converted": 1.2893082466144863e-05
+    },
+    "Q10": {
+      "peak": 0.21234884984444546,
+      "w_peak": 0.699,
+      "peak_coarse": 0.2123485478478937,
+      "G070": 0.2123485478478937,
+      "G1": -0.00023540950871037136,
+      "change": -3.3370839758628534e-05,
+      "threshold": 7.249470370673805e-06,
+      "resolved": true,
+      "uncertainty": 1.2067120145342614e-06,
+      "root": 0.9998598437268833,
+      "bracket": [
+        0.99975,
+        1.0
+      ],
+      "above_max": -0.0006557614788242905,
+      "n_above": 92,
+      "above_detected": [],
+      "rms": [
+        3.995004177470089e-06,
+        7.946098558577919e-08
+      ],
+      "order": 5.651806513667177,
+      "energy": [
+        2.657218251570364e-06,
+        5.176503248773751e-07
+      ],
+      "control_max": {
+        "mesh": 1.2861759624005487e-07,
+        "radius": 1.1363648890760913e-06,
+        "time": 5.790317720855143e-06,
+        "truncation": 4.2874448435981094e-10,
+        "incoming": 7.911113228147827e-17,
+        "current": 1.3475865473511206e-07
+      },
+      "control_at_peak": {
+        "mesh": 1.4239158518947193e-08,
+        "radius": 1.062313585098451e-06,
+        "time": 1.2067120145342614e-06,
+        "truncation": 1.4956924587750109e-12,
+        "incoming": 1.458747885878248e-22,
+        "current": 8.645952875863117e-08
+      },
+      "main_1": 1.2122969379001796,
+      "converted": 5.160994771427699e-05
+    },
+    "M": {
+      "peak": 0.21236701567171012,
+      "w_peak": 0.699,
+      "peak_coarse": 0.21236658314704404,
+      "G070": 0.21236658314704404,
+      "G1": -4.144415307438809e-05,
+      "change": -1.520501249396844e-05,
+      "threshold": 7.253664450423969e-06,
+      "resolved": true,
+      "uncertainty": 1.2081100411176493e-06,
+      "root": 0.9999752984926841,
+      "bracket": [
+        0.99975,
+        1.0
+      ],
+      "above_max": -0.0004613398331664298,
+      "n_above": 92,
+      "above_detected": [],
+      "rms": [
+        3.221086104916787e-06,
+        6.777197143171748e-08
+      ],
+      "order": 5.5707146777246175,
+      "energy": [
+        2.3357074207747096e-06,
+        4.1210039434250173e-07
+      ],
+      "control_max": {
+        "mesh": 1.110302932927354e-07,
+        "radius": 3.490899067593034e-07,
+        "time": 5.791463725923762e-06,
+        "truncation": 3.248071811512432e-10,
+        "incoming": 2.394921814488344e-15,
+        "current": 1.377273486646846e-07
+      },
+      "control_at_peak": {
+        "mesh": 9.900042785560004e-09,
+        "radius": 3.3603422910921665e-07,
+        "time": 1.2081100411176493e-06,
+        "truncation": 1.645350522494482e-12,
+        "incoming": 2.4246340716873923e-19,
+        "current": 8.656074412805026e-08
+      },
+      "main_1": 1.2123525368303778,
+      "converted": 1.4046316666036105e-05
+    }
+  },
+  "checks": {
+    "C convergence": true,
+    "C 16 flow": true,
+    "C 16 linear system": true,
+    "C 32 flow": true,
+    "C 32 linear system": true,
+    "C 64 flow": true,
+    "C 64 linear system": true,
+    "C temporal energy": true,
+    "C no mixing": true,
+    "C peak": true,
+    "C mesh": true,
+    "C radius": true,
+    "C time": true,
+    "C truncation": true,
+    "C incoming": true,
+    "C current": true,
+    "Q5 convergence": true,
+    "Q5 16 flow": true,
+    "Q5 16 linear system": true,
+    "Q5 32 flow": true,
+    "Q5 32 linear system": true,
+    "Q5 64 flow": true,
+    "Q5 64 linear system": true,
+    "Q5 temporal energy": true,
+    "Q5 parity": true,
+    "Q5 mesh": true,
+    "Q5 radius": true,
+    "Q5 time": true,
+    "Q5 truncation": true,
+    "Q5 incoming": true,
+    "Q5 current": true,
+    "Q10 convergence": true,
+    "Q10 16 flow": true,
+    "Q10 16 linear system": true,
+    "Q10 32 flow": true,
+    "Q10 32 linear system": true,
+    "Q10 64 flow": true,
+    "Q10 64 linear system": true,
+    "Q10 temporal energy": true,
+    "Q10 parity": true,
+    "Q10 mesh": true,
+    "Q10 radius": true,
+    "Q10 time": true,
+    "Q10 truncation": true,
+    "Q10 incoming": true,
+    "Q10 current": true,
+    "M convergence": true,
+    "M 16 flow": true,
+    "M 16 linear system": true,
+    "M 32 flow": true,
+    "M 32 linear system": true,
+    "M 64 flow": true,
+    "M 64 linear system": true,
+    "M temporal energy": true,
+    "M mesh": true,
+    "M radius": true,
+    "M time": true,
+    "M truncation": true,
+    "M incoming": true,
+    "M current": true
+  }
+}

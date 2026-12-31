@@ -1,0 +1,633 @@
+{
+  "reference": {
+    "max_step": 4.135580766728708e-13,
+    "max_wr": 1.8298973447627986e-10,
+    "peaks": [
+      [
+        0.7,
+        0.21238146297647775
+      ],
+      [
+        1.675,
+        0.0473147821447828
+      ]
+    ]
+  },
+  "cpu": {
+    "causal": {
+      "inner": 0.4451304753085245,
+      "outer": 0.4522494415381155,
+      "leak": 3.615547258759961e-22,
+      "t_peak": 1.18125,
+      "t_ray": 1.2162907318741552
+    },
+    "grids": {
+      "20": {
+        "ports": {
+          "6": {
+            "maxerr": 0.00011068771116984344,
+            "rms": 2.7896805149649692e-05,
+            "horizon": 1.3300936778787298e-05,
+            "wronskian": 7.725860754304037e-05,
+            "current": 1.3300936779037098e-05,
+            "threshold": 3.0340594051936343e-05,
+            "tail": 3.4669689941813076e-05,
+            "port_refinement": 2.772226892489016e-13,
+            "min_input": 0.09643799497208563,
+            "peak1": [
+              0.7,
+              0.212381544614747
+            ],
+            "peak2": [
+              1.675,
+              0.04731647580259235
+            ]
+          },
+          "4": {
+            "maxerr": 0.00010450795728655926,
+            "rms": 2.5953781499101665e-05,
+            "horizon": 8.82690532844066e-06,
+            "wronskian": 7.1542816730219e-05,
+            "current": 8.826905328773726e-06,
+            "threshold": 2.74236380389814e-05,
+            "tail": 9.738733760755736e-06,
+            "port_refinement": 1.2757572775967674e-12,
+            "min_input": 0.09643801446436673,
+            "peak1": [
+              0.7,
+              0.21238157511879452
+            ],
+            "peak2": [
+              1.675,
+              0.04731752489555219
+            ]
+          }
+        },
+        "energy": [
+          6.864021396007467e-05,
+          1.4758891451173416e-06,
+          1.2815762011511373e-06
+        ],
+        "port_delta": 6.648339616388554e-06,
+        "fluxes": [
+          -0.7097294218637372,
+          -0.7097965862521941,
+          -0.7097976812385113,
+          -0.7097978678274637,
+          -0.7097980620774985
+        ]
+      },
+      "40": {
+        "ports": {
+          "6": {
+            "maxerr": 1.8849338262461046e-06,
+            "rms": 4.935929411176539e-07,
+            "horizon": 4.028256283400422e-07,
+            "wronskian": 1.3946496365546679e-06,
+            "current": 4.0282562820126433e-07,
+            "threshold": 6.026981104190199e-07,
+            "tail": 3.4668544101057464e-05,
+            "port_refinement": 2.76667577736589e-13,
+            "min_input": 0.09643799754778576,
+            "peak1": [
+              0.7,
+              0.21238146402304992
+            ],
+            "peak2": [
+              1.675,
+              0.04731478425137259
+            ]
+          },
+          "4": {
+            "maxerr": 1.7018885031250264e-06,
+            "rms": 4.3482162980304166e-07,
+            "horizon": 2.671232420814462e-07,
+            "wronskian": 1.205734889708765e-06,
+            "current": 2.6712324216471295e-07,
+            "threshold": 5.085371355129098e-07,
+            "tail": 9.735095085838807e-06,
+            "port_refinement": 1.2759793222016924e-12,
+            "min_input": 0.09643799673160398,
+            "peak1": [
+              0.7,
+              0.2123814596125384
+            ],
+            "peak2": [
+              1.675,
+              0.04731481477577981
+            ]
+          }
+        },
+        "energy": [
+          3.237553223876599e-06,
+          4.456697643753047e-08,
+          3.702730700632411e-08
+        ],
+        "port_delta": 1.9594229505592864e-07,
+        "fluxes": [
+          -0.7097943257528108,
+          -0.7097975187399247,
+          -0.70979754997851,
+          -0.7097975557672036,
+          -0.7097975633060349
+        ]
+      },
+      "80": {
+        "ports": {
+          "6": {
+            "maxerr": 6.537634500425327e-08,
+            "rms": 1.7638877344620116e-08,
+            "horizon": 6.565302626548863e-08,
+            "wronskian": 6.556224158016377e-08,
+            "current": 6.5653026765089e-08,
+            "threshold": 9.687525226453886e-09,
+            "tail": 3.466848433686387e-05,
+            "port_refinement": 2.772226892489016e-13,
+            "min_input": 0.09643799758763948,
+            "peak1": [
+              0.7,
+              0.2123814633492782
+            ],
+            "peak2": [
+              1.675,
+              0.047314786248336516
+            ]
+          },
+          "4": {
+            "maxerr": 4.6868796177435e-08,
+            "rms": 1.2912410694231832e-08,
+            "horizon": 4.7381333106999435e-08,
+            "wronskian": 4.716050297504104e-08,
+            "current": 4.7381332468621196e-08,
+            "threshold": 3.1446310000404765e-09,
+            "tail": 9.734990302767699e-06,
+            "port_refinement": 1.2750911437819923e-12,
+            "min_input": 0.0964379964527546,
+            "peak1": [
+              0.7,
+              0.21238145831326682
+            ],
+            "peak2": [
+              1.675,
+              0.04731478465778571
+            ]
+          }
+        },
+        "energy": [
+          1.2638260198233848e-07,
+          8.385939679056846e-09,
+          1.2122933293350673e-08
+        ],
+        "port_delta": 5.487445742247132e-08,
+        "fluxes": [
+          -0.7097974231062332,
+          -0.7097975480627953,
+          -0.7097975490575892,
+          -0.7097975492377672,
+          -0.7097975494872387
+        ]
+      }
+    },
+    "order": [
+      5.820634335631754,
+      4.806491116395056
+    ],
+    "times": {
+      "20": {
+        "threads": 16,
+        "resident_s": {
+          "median": 0.253689521,
+          "min": 0.244654719,
+          "max": 0.292796579,
+          "mad": 0.007097909000000013
+        },
+        "with_copy_s": {
+          "median": 0.255525155,
+          "min": 0.246571122,
+          "max": 0.294706243,
+          "mad": 0.007119717999999997
+        }
+      },
+      "40": {
+        "threads": 8,
+        "resident_s": {
+          "median": 2.007775749,
+          "min": 1.964320437,
+          "max": 2.096697007,
+          "mad": 0.029820042000000324
+        },
+        "with_copy_s": {
+          "median": 2.011329314,
+          "min": 1.96774077,
+          "max": 2.10013853,
+          "mad": 0.029746840000000052
+        }
+      },
+      "80": {
+        "threads": 8,
+        "resident_s": {
+          "median": 11.625237234,
+          "min": 11.387230949,
+          "max": 12.059385493,
+          "mad": 0.15265055300000085
+        },
+        "with_copy_s": {
+          "median": 11.633198703,
+          "min": 11.395391379,
+          "max": 12.067803498,
+          "mad": 0.15266552299999958
+        }
+      }
+    }
+  },
+  "gpu": {
+    "causal": {
+      "inner": 0.4451304753085245,
+      "outer": 0.4522494415381155,
+      "leak": 3.615547258759961e-22,
+      "t_peak": 1.18125,
+      "t_ray": 1.2162907318741552
+    },
+    "grids": {
+      "20": {
+        "ports": {
+          "6": {
+            "maxerr": 0.00011068771116984344,
+            "rms": 2.7896805149649692e-05,
+            "horizon": 1.3300936778787298e-05,
+            "wronskian": 7.725860754304037e-05,
+            "current": 1.3300936779037098e-05,
+            "threshold": 3.0340594051936343e-05,
+            "tail": 3.4669689941813076e-05,
+            "port_refinement": 2.772226892489016e-13,
+            "min_input": 0.09643799497208563,
+            "peak1": [
+              0.7,
+              0.212381544614747
+            ],
+            "peak2": [
+              1.675,
+              0.04731647580259235
+            ]
+          },
+          "4": {
+            "maxerr": 0.00010450795728655926,
+            "rms": 2.5953781499101665e-05,
+            "horizon": 8.82690532844066e-06,
+            "wronskian": 7.1542816730219e-05,
+            "current": 8.826905328773726e-06,
+            "threshold": 2.74236380389814e-05,
+            "tail": 9.738733760755736e-06,
+            "port_refinement": 1.2757572775967674e-12,
+            "min_input": 0.09643801446436673,
+            "peak1": [
+              0.7,
+              0.21238157511879452
+            ],
+            "peak2": [
+              1.675,
+              0.04731752489555219
+            ]
+          }
+        },
+        "energy": [
+          6.864021396007467e-05,
+          1.4758891451173416e-06,
+          1.2815762011511373e-06
+        ],
+        "port_delta": 6.648339616388554e-06,
+        "fluxes": [
+          -0.7097294218637372,
+          -0.7097965862521941,
+          -0.7097976812385113,
+          -0.7097978678274637,
+          -0.7097980620774985
+        ]
+      },
+      "40": {
+        "ports": {
+          "6": {
+            "maxerr": 1.8849338262461046e-06,
+            "rms": 4.935929411176539e-07,
+            "horizon": 4.028256283400422e-07,
+            "wronskian": 1.3946496365546679e-06,
+            "current": 4.0282562820126433e-07,
+            "threshold": 6.026981104190199e-07,
+            "tail": 3.4668544101057464e-05,
+            "port_refinement": 2.76667577736589e-13,
+            "min_input": 0.09643799754778576,
+            "peak1": [
+              0.7,
+              0.21238146402304992
+            ],
+            "peak2": [
+              1.675,
+              0.04731478425137259
+            ]
+          },
+          "4": {
+            "maxerr": 1.7018885031250264e-06,
+            "rms": 4.3482162980304166e-07,
+            "horizon": 2.671232420814462e-07,
+            "wronskian": 1.205734889708765e-06,
+            "current": 2.6712324216471295e-07,
+            "threshold": 5.085371355129098e-07,
+            "tail": 9.735095085838807e-06,
+            "port_refinement": 1.2759793222016924e-12,
+            "min_input": 0.09643799673160398,
+            "peak1": [
+              0.7,
+              0.2123814596125384
+            ],
+            "peak2": [
+              1.675,
+              0.04731481477577981
+            ]
+          }
+        },
+        "energy": [
+          3.237553223876599e-06,
+          4.456697643753047e-08,
+          3.702730700632411e-08
+        ],
+        "port_delta": 1.9594229505592864e-07,
+        "fluxes": [
+          -0.7097943257528108,
+          -0.7097975187399247,
+          -0.70979754997851,
+          -0.7097975557672036,
+          -0.7097975633060349
+        ]
+      },
+      "80": {
+        "ports": {
+          "6": {
+            "maxerr": 6.537634500425327e-08,
+            "rms": 1.7638877344620116e-08,
+            "horizon": 6.565302626548863e-08,
+            "wronskian": 6.556224158016377e-08,
+            "current": 6.5653026765089e-08,
+            "threshold": 9.687525226453886e-09,
+            "tail": 3.466848433686387e-05,
+            "port_refinement": 2.772226892489016e-13,
+            "min_input": 0.09643799758763948,
+            "peak1": [
+              0.7,
+              0.2123814633492782
+            ],
+            "peak2": [
+              1.675,
+              0.047314786248336516
+            ]
+          },
+          "4": {
+            "maxerr": 4.6868796177435e-08,
+            "rms": 1.2912410694231832e-08,
+            "horizon": 4.7381333106999435e-08,
+            "wronskian": 4.716050297504104e-08,
+            "current": 4.7381332468621196e-08,
+            "threshold": 3.1446310000404765e-09,
+            "tail": 9.734990302767699e-06,
+            "port_refinement": 1.2750911437819923e-12,
+            "min_input": 0.0964379964527546,
+            "peak1": [
+              0.7,
+              0.21238145831326682
+            ],
+            "peak2": [
+              1.675,
+              0.04731478465778571
+            ]
+          }
+        },
+        "energy": [
+          1.2638260198233848e-07,
+          8.385939679056846e-09,
+          1.2122933293350673e-08
+        ],
+        "port_delta": 5.487445742247132e-08,
+        "fluxes": [
+          -0.7097974231062332,
+          -0.7097975480627953,
+          -0.7097975490575892,
+          -0.7097975492377672,
+          -0.7097975494872387
+        ]
+      }
+    },
+    "order": [
+      5.820634335631754,
+      4.806491116395056
+    ],
+    "times": {
+      "20": {
+        "threads": 0,
+        "resident_s": {
+          "median": 0.310965655,
+          "min": 0.306039833,
+          "max": 0.366225034,
+          "mad": 0.002850185999999977
+        },
+        "with_copy_s": {
+          "median": 0.311982127,
+          "min": 0.307262849,
+          "max": 0.367873454,
+          "mad": 0.002878457000000001
+        }
+      },
+      "40": {
+        "threads": 0,
+        "resident_s": {
+          "median": 1.194758508,
+          "min": 1.183171602,
+          "max": 1.27517863,
+          "mad": 0.011227649999999922
+        },
+        "with_copy_s": {
+          "median": 1.197309269,
+          "min": 1.185756933,
+          "max": 1.278675353,
+          "mad": 0.011001078000000053
+        }
+      },
+      "80": {
+        "threads": 0,
+        "resident_s": {
+          "median": 7.40805889,
+          "min": 7.230895426,
+          "max": 13.973844477,
+          "mad": 0.04634348900000074
+        },
+        "with_copy_s": {
+          "median": 7.413742231,
+          "min": 7.238565516,
+          "max": 13.979448905,
+          "mad": 0.046132271999999475
+        }
+      }
+    }
+  },
+  "comparison": {
+    "inside": {
+      "exact": true,
+      "unequal_words": 0,
+      "doubles": 2214912,
+      "field_error": 0.0
+    },
+    "outside": {
+      "exact": true,
+      "unequal_words": 0,
+      "doubles": 2214912,
+      "field_error": 0.0
+    },
+    "s20": {
+      "exact": true,
+      "unequal_words": 0,
+      "doubles": 2968128,
+      "field_error": 0.0,
+      "observables_error": 0.0,
+      "ratio_resident_s": 0.8158120259293585,
+      "ratio_with_copy_s": 0.8190378002006506
+    },
+    "s40": {
+      "exact": true,
+      "unequal_words": 0,
+      "doubles": 6950016,
+      "field_error": 0.0,
+      "observables_error": 0.0,
+      "ratio_resident_s": 1.6804866720396687,
+      "ratio_with_copy_s": 1.6798745036692773
+    },
+    "s80": {
+      "exact": true,
+      "unequal_words": 0,
+      "doubles": 17955072,
+      "field_error": 0.0,
+      "observables_error": 0.0,
+      "ratio_resident_s": 1.5692690091452552,
+      "ratio_with_copy_s": 1.5691398946077006
+    }
+  },
+  "tests": {
+    "94 prescribed frequencies": true,
+    "finite ODE": true,
+    "ODE step": true,
+    "ODE Wronskian": true,
+    "ODE BCL m=1": true,
+    "ODE BCL m=2": true,
+    "cpu inside finite": true,
+    "cpu inside sampling": true,
+    "cpu outside finite": true,
+    "cpu outside sampling": true,
+    "cpu trapped": true,
+    "cpu outward ray": true,
+    "cpu timing cases": true,
+    "pilot count": true,
+    "pilot 20 2": true,
+    "pilot 20 4": true,
+    "pilot 20 8": true,
+    "pilot 20 16": true,
+    "pilot 40 2": true,
+    "pilot 40 4": true,
+    "pilot 40 8": true,
+    "pilot 40 16": true,
+    "pilot 80 2": true,
+    "pilot 80 4": true,
+    "pilot 80 8": true,
+    "pilot 80 16": true,
+    "cpu timing inside": true,
+    "cpu timing outside": true,
+    "cpu timing s20": true,
+    "cpu timing s40": true,
+    "cpu timing s80": true,
+    "cpu s20 finite": true,
+    "cpu s20 sampling": true,
+    "cpu20 positive input": true,
+    "cpu 20 r6 physical input": true,
+    "cpu 20 r4 physical input": true,
+    "cpu s40 finite": true,
+    "cpu s40 sampling": true,
+    "cpu40 positive input": true,
+    "cpu 40 r6 physical input": true,
+    "cpu 40 r4 physical input": true,
+    "cpu s80 finite": true,
+    "cpu s80 sampling": true,
+    "cpu80 positive input": true,
+    "cpu energy": true,
+    "cpu 80 r6 physical input": true,
+    "cpu 80 r6 sign": true,
+    "cpu 80 r6 maxerr": true,
+    "cpu 80 r6 horizon": true,
+    "cpu 80 r6 wronskian": true,
+    "cpu 80 r6 current": true,
+    "cpu 80 r6 threshold": true,
+    "cpu 80 r6 tail": true,
+    "cpu 80 r6 peaks": true,
+    "cpu 80 r4 physical input": true,
+    "cpu 80 r4 sign": true,
+    "cpu 80 r4 maxerr": true,
+    "cpu 80 r4 horizon": true,
+    "cpu 80 r4 wronskian": true,
+    "cpu 80 r4 current": true,
+    "cpu 80 r4 threshold": true,
+    "cpu 80 r4 tail": true,
+    "cpu 80 r4 peaks": true,
+    "cpu 80 two ports": true,
+    "cpu convergence": true,
+    "gpu inside finite": true,
+    "gpu inside sampling": true,
+    "gpu outside finite": true,
+    "gpu outside sampling": true,
+    "gpu trapped": true,
+    "gpu outward ray": true,
+    "gpu timing cases": true,
+    "gpu timing inside": true,
+    "gpu timing outside": true,
+    "gpu timing s20": true,
+    "gpu timing s40": true,
+    "gpu timing s80": true,
+    "gpu s20 finite": true,
+    "gpu s20 sampling": true,
+    "gpu20 positive input": true,
+    "gpu 20 r6 physical input": true,
+    "gpu 20 r4 physical input": true,
+    "gpu s40 finite": true,
+    "gpu s40 sampling": true,
+    "gpu40 positive input": true,
+    "gpu 40 r6 physical input": true,
+    "gpu 40 r4 physical input": true,
+    "gpu s80 finite": true,
+    "gpu s80 sampling": true,
+    "gpu80 positive input": true,
+    "gpu energy": true,
+    "gpu 80 r6 physical input": true,
+    "gpu 80 r6 sign": true,
+    "gpu 80 r6 maxerr": true,
+    "gpu 80 r6 horizon": true,
+    "gpu 80 r6 wronskian": true,
+    "gpu 80 r6 current": true,
+    "gpu 80 r6 threshold": true,
+    "gpu 80 r6 tail": true,
+    "gpu 80 r6 peaks": true,
+    "gpu 80 r4 physical input": true,
+    "gpu 80 r4 sign": true,
+    "gpu 80 r4 maxerr": true,
+    "gpu 80 r4 horizon": true,
+    "gpu 80 r4 wronskian": true,
+    "gpu 80 r4 current": true,
+    "gpu 80 r4 threshold": true,
+    "gpu 80 r4 tail": true,
+    "gpu 80 r4 peaks": true,
+    "gpu 80 two ports": true,
+    "gpu convergence": true,
+    "GPU and ROCm": true,
+    "fields inside": true,
+    "fields outside": true,
+    "fields s20": true,
+    "observables s20": true,
+    "fields s40": true,
+    "observables s40": true,
+    "fields s80": true,
+    "observables s80": true
+  }
+}

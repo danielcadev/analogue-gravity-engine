@@ -1,0 +1,66 @@
+{
+  "runs": 58,
+  "G_circular": 0.2123826681897516,
+  "max_condition": 1.0124541338964053,
+  "max_closure": 1.3132398814230672e-15,
+  "max_errors": {
+    "16": {
+      "energy": 0.001005198016814385,
+      "spectral": 5.521976085842706e-05,
+      "leakage": 2.3152505688093303e-08,
+      "cross": 5.611202265942705e-30
+    },
+    "32": {
+      "energy": 0.00011912492267857941,
+      "spectral": 0.00014841790056541182,
+      "leakage": 2.2857765124729532e-08,
+      "cross": 3.1511354911884414e-30
+    }
+  },
+  "max_relative_eta": {
+    "grid": 0.0018483238583419936,
+    "time": 5.6920955830985775e-06,
+    "boundary": 2.6130043122574165e-06,
+    "truncation": 1.177518497152974e-07,
+    "phase3": 2.8672476891089538e-05
+  },
+  "coarse_energy_above_1e_3": 2,
+  "checks": {
+    "condition": true,
+    "closure": true,
+    "circular_cross": true,
+    "circular_gain": true,
+    "leakage": true,
+    "spectral": true,
+    "energy": true,
+    "grid": true,
+    "time": true,
+    "boundary": true,
+    "truncation": true,
+    "phase3": true
+  },
+  "valid": true,
+  "quadratic_R32": {
+    "1_to_-1": true,
+    "-1_to_1": true,
+    "1_to_3": true,
+    "3_to_1": true
+  },
+  "all_fits_pass": true,
+  "max_combined_eta": 0.0018517701440836642,
+  "max_combined_3dK_far": 7.389995759066181e-05,
+  "K_min_all": 4.350694207093171,
+  "K_R32": [
+    4.819341337252308,
+    4.8206246973694835,
+    4.822771223774251,
+    4.825792514568004,
+    4.834531321713061,
+    4.8470429074791666
+  ],
+  "max_3u_far": 7.293486770532098e-05,
+  "min_margin_far": 3.795976251915336,
+  "asymmetry_persists": true,
+  "max_shift_far": 0.00483430803900331,
+  "stable_to_1pct": true
+}

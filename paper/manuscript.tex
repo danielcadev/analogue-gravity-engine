@@ -1,0 +1,298 @@
+\documentclass[aps,prd,reprint,amsmath,amssymb,nofootinbib,floatfix]{revtex4-2}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\definecolor{linkblue}{HTML}{125474}
+\usepackage[colorlinks=true,allcolors=linkblue,breaklinks=true]{hyperref}
+\hypersetup{pdftitle={Acoustic superradiance and mode conversion in a quadrupolar draining vortex},
+ pdfauthor={Daniel Javier Castrill\'on Pertuz},pdfsubject={Analogue Gravity Engine, version 1.0.0}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\ii}{\mathrm{i}}
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\DOI}[2]{\href{https://doi.org/#1}{#2}}
+\newcommand{\e}[1]{\times 10^{#1}}
+\newcommand{\Real}{\operatorname{Re}}
+\begin{document}
+\title{Acoustic superradiance and mode conversion in a quadrupolar draining vortex}
+\author{Daniel Javier Castrill\'on Pertuz}
+\noaffiliation
+\date{December 31, 2026}
+\begin{abstract}
+A stationary quadrupole couples azimuthal channels of a draining acoustic vortex at fixed frequency. We compare the fractions of incident energy converted from $+1$ to $-1$ and in the reverse direction in separate scattering experiments. A two-dimensional time evolution reproduces circular peak gains of $21.238\%$ and $4.731\%$ for modes 1 and 2. At unit circulation, quadrupole strength $0.10$, and frequency $0.700$, the extrapolated reverse conversion is $4.8763$ times the forward conversion, even though both fractions are below $0.024\%$. Reversing circulation exchanges the channels. The normalized difference grows initially as $0.9223\,C$, whereas the unnormalized difference peaks near $C=0.635$ at this frequency. We develop a radial Born expansion through third order in the conversion amplitude. For the slope at zero circulation its largest relative discrepancy from the two-dimensional calculation is $0.4049\%$ over 33 frequencies and seven deformation strengths up to $0.1481$. The strict circular excision bound is $4/27$. We distinguish this geometric restriction from any limit of the perturbation series.
+\end{abstract}
+\maketitle
+
+\section{Introduction}
+Can a weak, stationary departure from axial symmetry favor one direction of angular mode conversion while hardly changing the total reflected energy? The question involves two distinct measurements. A reflected wave can carry more energy than the incident wave when negative canonical energy enters the drain. A wave can also redistribute energy among modes while the total outgoing energy decreases.
+
+Acoustic horizons in moving fluids provide a setting for the first effect~\cite{unruh,visser}. The circular draining vortex admits a mode-by-mode superradiant flux identity~\cite{berti}. Its scattering phases, resonances and angular cross sections have been studied in detail~\cite{ab,resonances,dolan}. The water-wave experiment of Torres \textit{et al.} demonstrated rotational amplification and considered angular mixing from background asymmetries~\cite{torres}. Time-dependent binary systems offer another setting for superradiance~\cite{ribeiro}. Here a static distortion conserves frequency and changes angular order. We quantify this particular model with a two-dimensional solver and a separate expansion about the circular solutions. We make no claim of priority.
+
+\section{Background and observables}
+\subsection{Flow and causal domain}
+Set the sound speed, density and drainage parameter to unity. The flow has a locally defined velocity potential,
+\begin{equation}
+ \Phi=-\ln r+C\theta+\frac{\eps}{2r^2}\cos 2\theta .
+ \label{potential}
+\end{equation}
+Its circulation is $2\pi C$ and the inward volume flux is $2\pi$. The velocity is single valued, divergence free and locally irrotational off the origin. A prescribed conservative potential $-|\nabla\Phi|^2/2$ supports the uniform density. We neglect viscosity, dispersion and backreaction. The perturbation potential $\psi$ obeys
+\begin{align}
+ (\nabla^2-D_t^2)\psi&=0,\qquad D_t=\partial_t+\mathbf v\cdot\nabla ,\nonumber\\
+ v_r&=-1/r-\eps\cos(2\theta)/r^3,\nonumber\\
+ v_\theta/r&=C/r^2-\eps\sin(2\theta)/r^4 .
+ \label{eqwave}
+\end{align}
+For $\eps=0$ the sonic horizon is at $|v_r|=1$, or $r=1$, and rotates at $\Omega_H=C$. The ergosurface is at $|\mathbf v|=1$, or $r=\sqrt{1+C^2}$. A radial outward characteristic has speed $1-1/r$. For $C=1$, a pulse centered at $1.2$ escapes from within the ergoregion. Its peak reaches $1.5$ at $t=1.18125$, compared with $0.3+\ln(2.5)=1.21629$ for the central ray. Moving the initial center to $0.8$ reduces the exterior peak to $3.62\e{-22}$ of the control in this numerical test.
+
+For $\eps\ne0$ we excise the drain at a circle $r_i$ on which every characteristic goes inward. The largest outward speed there is $1-1/r_i+|\eps|/r_i^3$. Thus
+\begin{equation}
+ |\eps|<r_i^2(1-r_i)\leq 4/27,\qquad
+ r_i^{\mathrm{opt}}=2/3 .
+ \label{bound}
+\end{equation}
+Equality makes one direction marginal. The bound concerns this choice of boundary. The calculation does not impose a circular horizon on the deformed flow.
+
+\begin{figure*}[t]
+ \centering\includegraphics[width=\textwidth]{../figures/scattering.pdf}
+ \caption{(a) Circular gain at $C=1$ around the amplified band and its upper edge. The two-dimensional CPU and GPU points coincide. Curves follow the independent radial calculation. (b) Four transfer fractions in parts per million (ppm) of incident energy at $C=1$, $\omega=0.700$, $R=32$. The guides follow $\eps^2$ from the smallest measured deformation in each channel.}
+ \label{scattering}
+\end{figure*}
+
+\subsection{Energy and transfer}
+Write $P=D_t\psi$, $Q=\partial_r\psi$, $L=\partial_\theta\psi$, $U=\partial_t\psi$ and $J=Q-v_rP$. Time translation of the acoustic action gives the canonical energy density and outward flux
+\begin{align}
+ {\cal E}&=PU-\tfrac12(P^2-Q^2-L^2/r^2),\nonumber\\
+ {\cal F}(r)&=-r\int_0^{2\pi} UJ\,\dd\theta .
+ \label{flux}
+\end{align}
+For any annulus the time derivative of its integrated energy is the inner flux minus the outer flux. In frequency space we use the real part of the product with $U^*$, with a common normalization for both directions.
+
+Let $\eta_{m\to j}$ be the outgoing energy in $j$ divided by all incident energy for a prepared input $m$. The total gain is $G_m=\sum_j\eta_{m\to j}-1$. We study
+\begin{align}
+ A&=\eta_{+1\to-1},\qquad B=\eta_{-1\to+1},\nonumber\\
+ K&=B/A,\quad D=\frac{B-A}{B+A},\quad \Delta=B-A .
+ \label{ratios}
+\end{align}
+The two terms come from separate incidences. A large $K$ can accompany two small conversion fractions. At zero deformation both vanish and $D$ is undefined. Reflection $\theta\mapsto-\theta$ takes $C$ to $-C$, so $A(C)=B(-C)$ and $D$ is odd in $C$.
+
+\section{Two-dimensional measurement}
+\subsection{Evolution and circular reference}
+We evolve the real fields $P-Q$, $P+Q$ and $L$ in radius and angle. The explicit fourth-order Runge--Kutta method uses fifth-order radial differences with fourth-order boundary closures and sixth-order periodic angular differences. Incoming characteristics at the outer boundary carry a broadband pulse. No data enter from the excised region. Angular and temporal Fourier analysis follows the evolution.
+
+For the circular reference, set $F=1-r^{-2}$, $k_m=\omega-mC/r^2$ and $\dd x/\dd r=1/F$. With time convention $e^{-\ii\omega t}$ the reduced radial wave satisfies~\cite{berti,dolan}
+\begin{equation}
+ \frac{\dd^2 H}{\dd x^2}+
+ \left[k_m^2-\frac{F}{r^2}\left(m^2-\frac14+\frac{5}{4r^2}\right)\right]H=0 .
+ \label{radial}
+\end{equation}
+A unit incident wave has reflected amplitude $\mathcal R$ at infinity and horizon amplitude $\mathcal T$ multiplying $e^{-\ii(\omega-mC)x}$. Conservation of the Wronskian yields
+\begin{equation}
+ G_m=|\mathcal R|^2-1=-\frac{\omega-mC}{\omega}|\mathcal T|^2 .
+ \label{identity}
+\end{equation}
+For positive frequency the amplified interval is $0<\omega<mC$. An independent integration from $x=-16$ to 96 changes $G_m$ by at most $4.14\e{-13}$ when the step is halved from 0.005. The two-dimensional evolution uses no radial reference solution. Its detector calibration does use the same exterior potential.
+
+\begin{table}[b]
+ \caption{Circular benchmark at $C=1$ and $R=6$. Errors are gain fractions over 94 mode--frequency pairs. The last column gives the largest global energy imbalance relative to integrated incoming flux.}
+ \label{grids}
+ \begin{ruledtabular}
+ \begin{tabular}{lccc}
+ Grid & rms error & Maximum error & Imbalance\\ \hline
+ $161\times32$ & $2.790\e{-5}$ & $1.107\e{-4}$ & $6.864\e{-5}$\\
+ $321\times64$ & $4.936\e{-7}$ & $1.885\e{-6}$ & $3.238\e{-6}$\\
+ $641\times128$ & $1.764\e{-8}$ & $6.538\e{-8}$ & $1.264\e{-7}$\\
+ \end{tabular}
+ \end{ruledtabular}
+\end{table}
+
+The circular runs cover $0.5\le r\le8.5$ to $t=128$ with $\Delta t=\Delta r/4$. Successive refinements give effective orders 5.82 and 4.81 for the rms gain error (Table~\ref{grids}). The maximum fine-grid spectral flux mismatch between detector and horizon is $6.57\e{-8}$ of incident flux. At $\omega=0.700$ for $m=1$, reflected and incident fluxes are 5.36375 and 4.42414. Their difference agrees with the outward signed horizon flux, as expected when negative energy flows inward.
+
+The largest sampled gains are $21.238146\%$ at $\omega=0.700$ for $m=1$ and $4.731479\%$ at $1.675$ for $m=2$ [Fig.~\ref{scattering}(a)]. Both pass through zero to within $10^{-8}$ at $\omega=mC$. All sampled above-threshold and negative-$m$ controls give absorption. The 32,303,040 stored binary64 values in the circular and causal tests agree bit for bit between the Ryzen 7 5700X and Radeon RX 9060 XT with contraction disabled. This is a result for these builds and inputs.
+
+\subsection{Deformation and finite detectors}
+A separate, finer frequency scan for $m=1$ at $R=12$ resolves a small peak reduction from $21.23822\%$ to $21.23488\%$ as $\eps$ rises from 0 to 0.10. The highest samples occur at $\omega=0.699$. None of 92 samples from $1.00025$ to $1.30$ shows net amplification in any of four configurations, including a mixed control with an extra $\cos(3\theta)$ harmonic. The deformed problem need not obey the circular single-channel threshold.
+
+For the bidirectional measurements, four real pulses with angular dependence $\cos m\theta$ or $\sin m\theta$ for $m=1,3$ span the incident channels. At each radius $R$ and frequency we form the two detector coordinates
+\begin{equation}
+ H_R=\sqrt{R}\,\frac{\ii U}{\omega},\qquad
+ H_{x,R}=\sqrt{R}\,J+\frac{F}{2R}H_R .
+ \label{detector}
+\end{equation}
+In a circular channel these are the reduced field and its $x$ derivative up to a common phase. For the deformed flow they define a projection using its full current. Decomposition against an outgoing circular solution and its conjugate, with Wronskian normalization, gives incoming and outgoing matrices. Inverting the incident block for $m=\pm1,\pm3$ isolates each input. Power in other incident channels and the difference between summed and direct flux provide diagnostics.
+
+\begin{figure*}[t]
+ \centering\includegraphics[width=\textwidth]{../figures/conversion.pdf}
+ \caption{Conversion at $\eps=0.10$, $\omega=0.700$. (a) Radius dependence at $C=1$. The limiting ratio follows from separate fits to the two energy fractions. The four outer radii were held out. (b) The transferred-energy difference reaches a maximum at intermediate circulation. Symbols show the extrapolated two-dimensional results. The reference uses first-order amplitudes.}
+ \label{conversion}
+\end{figure*}
+
+With $C=1$, $\omega=0.700$ and $R=32$, six deformations from 0.0125 to 0.10 give log--log slopes of 2.00028 for $A$ and 2.00280 for $B$. The $+1\to+3$ and $+3\to+1$ slopes are 1.99993 and 2.00022 [Fig.~\ref{scattering}(b)]. The approximate quadratic law is compatible with a linear conversion amplitude. The half-turn symmetry of Eq.~(\ref{potential}) excludes conversion from odd to even orders.
+
+For the large-radius study we use $r_i=0.625$, an outer radius of 68.625, and 16 or 32 radial intervals per unit with 32 or 64 angles. We compare windows ending at 768 and 688. At each of the 33 frequencies $\omega=0.500,0.525,\ldots,1.300$, we fit $A$ and $B$ separately to
+\begin{equation}
+ a+b(32/R)^2+c(32/R)^3,\quad R=24,28,\ldots,64 .
+ \label{fit}
+\end{equation}
+The intercepts estimate large-radius fractions. The choice is empirical. A reduced fit omits the cubic term and uses $R\ge32$. For $C=1$ an extended run tests the original fits at $R=68,72,76,80$. The largest relative error in predicted $K$ there is $1.61\e{-6}$ or less. Finite-radius agreement alone cannot establish the exact infinite-radius limit.
+
+\section{Circulation dependence}
+At $\omega=0.700$, $C=1$ and $\eps=0.10$, $K$ rises from 4.8470 at $R=32$ to 4.8691 at 64 [Fig.~\ref{conversion}(a)]. The extrapolated fractions are 47.011 and 229.237 parts per million (ppm), giving $K_\infty\simeq4.8763$. Across the frequency band the ratio decreases from 5.6708 to 4.4642. This preference survives above the circular amplification threshold. The largest channel-exchange or null-test residual at $C=0,\pm1$ is $2.46\e{-13}$, consistent with the reflection symmetry of the discrete calculation.
+
+To measure the response near zero circulation we use
+\begin{align}
+ d(h)&=\frac{D(h)-D(-h)}{2h},\qquad h=1/160,\nonumber\\
+ s&=\left.\partial_C D\right|_{C=0}\simeq\frac{4d(h)-d(2h)}{3}.
+ \label{slope}
+\end{align}
+All four signed inputs are evolved independently. We find $s=0.922280$ at $\omega=0.700$ and $\eps=0.10$. The tangent describes the sampled small positive circulations through 0.10 to within 1\% over the band.
+
+To locate the peak of $\Delta$, write $S=A+B$ and $\Delta=SD$. At an interior maximum with $S,D>0$, the logarithmic derivatives satisfy $D'/D=-S'/S$. At $\omega=0.700$ the increase in contrast ceases to offset the decrease in total conversion near $C=0.635$ [Fig.~\ref{conversion}(b)]. At $C=0.625$, $0.6375$ and $0.650$, the extrapolated values are 243.000, 243.072 and 242.896 ppm, respectively. The smaller adjacent gap, 0.0715 ppm before rounding, exceeds three times the sum of the two numerical sensitivities, 0.0193 ppm. Three- and five-point parabolas put the vertex at 0.63486 and 0.63543. These are interpolations. The sampled maximum is at 0.6375.
+
+The fitted peak moves from $C\simeq0.466$ to 1.360 over the frequency scan. The high-frequency endpoint lacks a centered five-point check. The largest individual sample is 358.010 ppm at $\omega=1.250$ and $C=1.30$. Interpolating in $C$ changes the frequency with the largest estimated height to 1.275. The scan cannot resolve a unique optimum in both variables.
+
+\section{Born expansion about the circular flow}
+\subsection{First-order coupling}
+In the distorted-wave Born expansion the small parameter is the deformation. The reference waves include drainage and circulation exactly. Write $D_t=M+\eps V$, with
+\begin{align}
+ M&=\partial_t-r^{-1}\partial_r+Cr^{-2}\partial_\theta,\nonumber\\
+ V&=-r^{-3}\cos(2\theta)\partial_r-r^{-4}\sin(2\theta)\partial_\theta .
+\end{align}
+Substitution of $\psi=\sum_{n\ge0}\eps^n\psi_n$ into Eq.~(\ref{eqwave}) gives, with negative orders set to zero,
+\begin{equation}
+ (\nabla^2-M^2)\psi_n=(MV+VM)\psi_{n-1}+V^2\psi_{n-2}.
+ \label{hierarchy}
+\end{equation}
+For $e^{\ii m\theta-\ii\omega t}$ define $M_m=-r^{-1}\partial_r-\ii k_m$. In laboratory coordinates the radial operator is
+\begin{align}
+ {\cal L}_m y={}&F y''+(r^{-1}+r^{-3}-2\ii k_m/r)y'\nonumber\\
+ &+(k_m^2-m^2/r^2-2\ii mC/r^4)y .
+ \label{lab}
+\end{align}
+The two Fourier components of $V$ change $m$ by $\pm2$. For $m=\pm1$ the component taking $m$ to $-m$ is $T=-\partial_r/(2r^3)+1/(2r^4)$. Given $\mathcal L_m y_m=0$, the first-order response $g$ solves
+\begin{align}
+ {\cal L}_{-m}g&=(M_{-m}T+TM_m)y_m=Q_m,\nonumber\\
+ Q_m&=\frac{y_m''}{r^4}+
+ \left(\frac{\ii\omega}{r^3}-\frac{3}{r^5}\right)y_m'\nonumber\\
+ &\quad+\left(\frac{2+\ii mC}{r^6}-\frac{\ii\omega}{r^4}\right)y_m .
+ \label{force}
+\end{align}
+Both orderings contribute since $M$ differentiates the perturbation. The subscripted source $Q_m$ here is distinct from the real field gradient $Q$.
+
+Use the regular branch at $r=1$ with $y_m(1)=1$ and $g(1)=0$. The latter selects a particular solution. To match at finite $R$ the current needs its own variation,
+\begin{align}
+ J_m[y]&=F y'-\ii k_m y/r,\nonumber\\
+ \delta J_m&=-y_m'/r^4+
+ \left(1/(2r^5)-\ii k_m/(2r^3)\right)y_m .
+ \label{dcurrent}
+\end{align}
+Project $g$ with $J_{-m}[g]+\delta J_m$. Denote incident and outgoing coefficients of $y_j$ by $a_j,d_j$ and of this particular response by $a_g,d_g$. Subtracting the homogeneous solution with the unwanted incidence gives
+\begin{equation}
+ t_1=\frac{d_g-a_gd_{-m}/a_{-m}}{a_m}.
+ \label{t1}
+\end{equation}
+This expression is unchanged by adding a multiple of $y_{-m}$ to $g$.
+
+\begin{figure*}[t]
+ \centering\includegraphics[width=\textwidth]{../figures/born.pdf}
+ \caption{(a) Slope $s$ of the directional contrast at zero circulation for $\eps=0.10$. The cubic term recovers the upturn at high frequency. (b) Largest relative slope error among 33 frequencies at each deformation. The additional numerical margin uses changes of resolution, time window, extrapolation, differentiation, radial step and cutoff. The vertical line marks the preselected 2\% criterion.}
+ \label{born}
+\end{figure*}
+
+\subsection{Origin of the direction dependence}
+A separate quadrature uses only the homogeneous modes. Let $\chi_j=(\omega-jC)\ln(r^2-1)/2+jC\ln r$. Multiplying Eq.~(\ref{force}) by $y_{-m}$ and subtracting the corresponding homogeneous equation times $g$ gives
+\begin{align}
+ \frac{\dd}{\dd r}\left[rF e^{-2\ii\chi_{-m}}(y_{-m}g'-y_{-m}'g)\right]
+ =r e^{-2\ii\chi_{-m}}y_{-m}Q_m .
+ \label{overlap}
+\end{align}
+The lower boundary term vanishes by regularity. Call the integral of the right-hand side from 1 to $R$, plus $R e^{-2\ii\chi_{-m}(R)}y_{-m}(R)\,\delta J_m(R)$, $I_{-m,m}$. Taking the determinant of the exterior basis gives
+\begin{equation}
+ |t_1|^2=\frac{|I_{-m,m}|^2}{4\omega^2|a_m a_{-m}|^2}.
+\end{equation}
+The denominator is symmetric under exchange. Rotation changes the phase and radial structure in the numerator. At $\omega=0.700$, $C=1$, $R=384$, the overlap magnitudes for $A,B$ are 0.2128555 and 0.4686592. Their squared ratio is 4.84780. This first-order value follows from interference of the circular waves. The quadrature and forced calculation agree in $K$ to $4.3\e{-8}$ relative or better across 33 circulations at this frequency. Since the two overlap magnitudes exchange under reflection, the leading slope is $2\partial_C\ln |I_B|$ at zero, giving 0.917696.
+
+\subsection{Cubic amplitude and contrast}
+A quarter turn reverses $\eps$ and the sign of the cross amplitude. For a regular expansion, $t=\eps t_1+\eps^3 t_3+O(\eps^5)$. Recursing in Eq.~(\ref{hierarchy}) includes three single interactions and the two orderings of a single and a double interaction. A path from $+1$ to $-1$ through $|m|=5$ would require at least five elementary steps. Thus the four channels $\pm1,\pm3$ suffice through cubic order for these two matrix elements.
+
+For each regular horizon seed propagate the four-channel solution and expand the incoming and outgoing matrices $\mathsf I_n,\mathsf O_n$ at the detector. Writing $v_r=v_0+\eps v_1$, include the current terms
+\begin{align}
+ J_n={}&(\partial_r-v_0 M)\psi_n-(v_1M+v_0 V)\psi_{n-1}\nonumber\\
+       &-v_1 V\psi_{n-2}.
+\end{align}
+For unit incidence in $m$, the seed weights $z_n$ and outgoing coefficients $b_n$ follow from
+\begin{align}
+ z_n&=\mathsf I_0^{-1}\left(\delta_{n0}e_m-\sum_{\ell=1}^n\mathsf I_\ell z_{n-\ell}\right),\nonumber\\
+ b_n&=\sum_{\ell=0}^n\mathsf O_\ell z_{n-\ell},\qquad t_n=(b_n)_{-m}.
+ \label{matrix}
+\end{align}
+This cancels all extra incident waves through the retained order. We initialize the horizon series at $r=1.1$, integrate by fourth-order Runge--Kutta with step 0.01 and evaluate at 384. Halving the step and moving the detector to 192 separately test sensitivity.
+
+Label the complex coefficients in the two directions by $A_n,B_n$. Then
+\begin{equation}
+ A=\eps^2|A_1|^2+2\eps^4\Real(A_1^*A_3)+O(\eps^6)
+\end{equation}
+and similarly for $B$. Expanding the ratio itself yields
+\begin{align}
+ D_0&=\frac{|B_1|^2-|A_1|^2}{|B_1|^2+|A_1|^2},\nonumber\\
+ D_{\rm cub}&=D_0+\eps^2(1-D_0^2)\Real\left(\frac{B_3}{B_1}-\frac{A_3}{A_1}\right).
+ \label{cubic}
+\end{align}
+The omitted contrast terms start at order $\eps^4$. Only the difference of the relative amplitude corrections enters. We apply Eq.~(\ref{slope}) to Eq.~(\ref{cubic}) with the same circulations as in the two-dimensional runs. No coefficients are fitted to the measured transfers.
+
+\section{Tests of the expansion}
+At $\eps=0.10$ the first-order prediction meets a 2\% relative slope criterion at 28 of 33 frequencies. The failures begin at $\omega=1.200$. At 1.300 the slope rises from 0.874540 to 0.916651 with the cubic term, compared with 0.917315 in two dimensions. The worst error over the band falls from $4.6630\%$ to $0.0730\%$ [Fig.~\ref{born}(a)]. At 0.700 the corrected slope is 0.921807. For a separate check at $C=1$, taking the ratio of energies through fourth order gives $K=4.87527$ versus 4.87630 extrapolated.
+
+For the final scan we shift the inner radius to $2/3$ and keep a radial span of 68. The two grids have 15 and 30 radial intervals per unit, 32 and 64 angles, and 80 and 160 steps per time unit. At $\eps=0.1481$ a third grid doubles radial and temporal resolution at 64 angles. These 240 pulse evolutions supply the four circulations and four angular inputs for each grid and deformation. Each pulse supplies all 33 frequencies. The small change of grid explains the slight difference between the two tests at $\eps=0.10$.
+
+\begin{table}[t]
+ \caption{Extrapolated slope test. Each row passes all 33 frequencies. The error and the error with a numerical margin are maximized separately. The listed frequency maximizes the central error.}
+ \label{errors}
+ \begin{ruledtabular}
+ \begin{tabular}{cccc}
+ $\eps$ & $\omega$ & Max. error (\%) & With margin (\%)\\ \hline
+ 0.0500 & 1.300 & 0.00658 & 0.03271\\
+ 0.1000 & 0.925 & 0.07295 & 0.14053\\
+ 0.1200 & 0.900 & 0.15676 & 0.20723\\
+ 0.1400 & 0.850 & 0.31071 & 0.33073\\
+ 0.1450 & 0.850 & 0.36626 & 0.38627\\
+ 0.1480 & 0.850 & 0.40357 & 0.42357\\
+ 0.1481 & 0.850 & 0.40487 & 0.42488\\
+ \end{tabular}
+ \end{ruledtabular}
+\end{table}
+
+We compare $E=|s_{\rm cub}/s_{\rm 2D}-1|$ with 0.02 at each point. The two-dimensional sensitivity $u_{\rm 2D}$ is the largest absolute slope change under grid, window, radial fit or replacement of the derivative by $d(h)$. For $u_{\rm rad}$ we vary the radial step or outer cutoff. We also test
+\begin{equation}
+ E_{\rm marg}=E+3(u_{\rm 2D}+u_{\rm rad})/|s_{\rm 2D}| .
+\end{equation}
+This is a deterministic sensitivity test. Shared pulses and detector data preclude interpreting the 231 comparisons as independent statistical trials.
+
+Both tests pass at every sampled point [Table~\ref{errors} and Fig.~\ref{born}(b)]. At the worst central point $\eps=0.1481$, $\omega=0.850$, the two-dimensional slope is 0.910553 and the radial prediction is 0.906867. The largest direct error with both detectors at 64 is $0.40374\%$. In the final 64-angle runs the maximum normalized temporal energy residual is $3.53\e{-6}$ or less. Earlier coarse grids sometimes exceeded $10^{-3}$, reaching $2.06\e{-3}$ in the circulation scan. They serve as resolution checks. The corresponding fine-grid maximum was $6.58\e{-5}$.
+
+\section{Discussion}
+A quadrupole permits opposite azimuthal orders to couple in one interaction. Circulation weights the two radial overlaps differently. This accounts for the roughly fivefold preference at the reference parameters and the linear onset of the contrast. The peak in $\Delta$ tests the competing variation of the contrast and the sum of two small fractions. Neither the ratio nor the location of that peak is universal.
+
+The largest tested deformation is $4.81\e{-5}$ below the strict excision bound. We find no crossing of the 2\% criterion on this grid of parameters. Accuracy between samples, convergence of the full Born series and behavior beyond the excision bound remain unresolved. Our comparison tests a derivative at zero circulation. Its error does not bound every channel at finite circulation. The prescribed nondispersive model also limits direct application to laboratory flows.
+
+\section*{Data and code availability}
+The MIT-licensed release~\cite{archive} includes the C++ and HIP solvers, radial codes, reduced tables, figure sources and verification scripts. The archive gives checksums of the original large outputs. The full workflow regenerates the data. The small-data checks and the radial replay require no GPU.
+
+\begin{thebibliography}{9}
+\bibitem{unruh} W. G. Unruh, Experimental Black-Hole Evaporation?
+ \DOI{10.1103/PhysRevLett.46.1351}{Phys. Rev. Lett. \textbf{46}, 1351 (1981)}.
+\bibitem{visser} M. Visser, Acoustic black holes: horizons, ergospheres, and Hawking radiation,
+ \DOI{10.1088/0264-9381/15/6/024}{Classical Quantum Gravity \textbf{15}, 1767 (1998)}.
+\bibitem{berti} E. Berti, V. Cardoso, and J. P. S. Lemos, Quasinormal modes and classical wave propagation in analogue black holes,
+ \DOI{10.1103/PhysRevD.70.124006}{Phys. Rev. D \textbf{70}, 124006 (2004)}.
+\bibitem{ab} S. R. Dolan, E. S. Oliveira, and L. C. B. Crispino, Aharonov--Bohm effect in a draining bathtub vortex,
+ \DOI{10.1016/j.physletb.2011.06.013}{Phys. Lett. B \textbf{701}, 485 (2011)}.
+\bibitem{resonances} S. R. Dolan, L. A. Oliveira, and L. C. B. Crispino, Resonances of a rotating black hole analogue,
+ \DOI{10.1103/PhysRevD.85.044031}{Phys. Rev. D \textbf{85}, 044031 (2012)}.
+\bibitem{dolan} S. R. Dolan and E. S. Oliveira, Scattering by a draining bathtub vortex,
+ \DOI{10.1103/PhysRevD.87.124038}{Phys. Rev. D \textbf{87}, 124038 (2013)}.
+\bibitem{torres} T. Torres, S. Patrick, A. Coutant, M. Richartz, E. W. Tedford, and S. Weinfurtner, Rotational superradiant scattering in a vortex flow,
+ \DOI{10.1038/nphys4151}{Nat. Phys. \textbf{13}, 833 (2017)}.
+\bibitem{ribeiro} D. C. Ribeiro, M. Zilh\~ao, and V. Cardoso, Binary superradiance: A numerical study,
+ \DOI{10.1103/PhysRevD.105.084004}{Phys. Rev. D \textbf{105}, 084004 (2022)}.
+\bibitem{archive} D. J. Castrill\'on Pertuz, Analogue Gravity Engine, version 1.0.0, Zenodo (2026),
+ \DOI{10.5281/zenodo.25834631}{doi:10.5281/zenodo.25834631}.
+\end{thebibliography}
+\end{document}
