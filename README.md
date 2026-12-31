@@ -1,5 +1,7 @@
 # Analogue Gravity Engine
 
+[![Concept DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25834630.svg)](https://doi.org/10.5281/zenodo.25834630)
+
 **Acoustic superradiance and mode conversion in a quadrupolar draining vortex**
 
 [Manuscript (PDF)](paper/manuscript.pdf) · [LaTeX source](paper/manuscript.tex) · [Reproduction guide](METHODS.md) · [Version 1.0.0](https://doi.org/10.5281/zenodo.25834631) · [MIT license](LICENSE)
@@ -78,6 +80,28 @@ At ε = 0.10, the [first-order calculation](phase9/results/slopes.csv) passed th
 
 ## Citation
 
+Use the [version DOI](https://doi.org/10.5281/zenodo.25834631) for the exact measurements in this study. The [concept DOI](https://doi.org/10.5281/zenodo.25834630) identifies all versions.
+
 > Daniel Javier Castrillón Pertuz (2026). *Analogue Gravity Engine — Acoustic superradiance and mode conversion in a quadrupolar draining vortex* (Version 1.0.0) [Software]. Zenodo. [https://doi.org/10.5281/zenodo.25834631](https://doi.org/10.5281/zenodo.25834631)
+
+```bibtex
+@software{castrillon_pertuz_2026_age,
+  author    = {Castrillón Pertuz, Daniel Javier},
+  title     = {Analogue Gravity Engine — Acoustic superradiance and mode conversion in a quadrupolar draining vortex},
+  year      = {2026},
+  publisher = {Zenodo},
+  version   = {1.0.0},
+  doi       = {10.5281/zenodo.25834631},
+  url       = {https://doi.org/10.5281/zenodo.25834631}
+}
+```
+
+The [archived ZIP](https://zenodo.org/records/25834631/files/analogue-gravity-engine-1.0.0.zip?download=1) matches the Git archive of [tag v1.0.0](https://github.com/danielcadev/analogue-gravity-engine/tree/v1.0.0). Zenodo also provides the [standalone manuscript](https://zenodo.org/records/25834631/files/manuscript.pdf?download=1).
+
+```text
+SHA-256
+aa9aa907cbef9e100ba33c6d155f68013d5c338b881e747c8956e59a5e2ebd2b  analogue-gravity-engine-1.0.0.zip
+85bd7441c3d8e661c16bea9390a76be99c18ec7f5bb7b71a3985964e4dcbce6c  manuscript.pdf
+```
 
 Released under the [MIT License](LICENSE).
