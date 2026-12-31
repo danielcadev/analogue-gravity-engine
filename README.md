@@ -1,6 +1,7 @@
 # Analogue Gravity Engine
 
 [![Concept DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25834630.svg)](https://doi.org/10.5281/zenodo.25834630)
+[![Verify](https://github.com/danielcadev/analogue-gravity-engine/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/danielcadev/analogue-gravity-engine/actions/workflows/verify.yml)
 
 **Acoustic superradiance and mode conversion in a quadrupolar draining vortex**
 
